@@ -83,26 +83,14 @@
       
       <!-- Reproductor de audio minimalista -->
       <div class="reproductor-minimalista" style="margin-top: 20px;">
-        <audio id="miAudio" preload="metadata" loop>
-          <source src="canva/asset/Cyndi Lauper - Time After Time (Audio).mp3" type="audio/mpeg">
-          Tu navegador no soporta el reproductor de audio.
-        </audio>
-
-        <div class="contenedor-progreso" id="contenedorProgreso">
-          <div class="barra-progreso" id="barraProgreso"></div>
-        </div>
-
-        <div class="contenedor-boton-audio" id="anclaBotonAudio">
-          <button id="btnPlayPause" class="btn-play-minimalista" aria-label="Reproducir o Pausar">
-            <svg id="iconoPlay" class="icono-reproductor" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M8 5v14l11-7z"/>
-            </svg>
-            <svg id="iconoPause" class="icono-reproductor oculto" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>
-            </svg>
-          </button>
-        </div>
-      </div>
+     <audio id="miAudio" preload="auto" loop>
+        <source src="canva/asset/Cyndi Lauper - Time After Time (Audio).mp3" type="audio/mpeg">
+        Tu navegador no soporta el reproductor de audio.
+      </audio>
+    </section>
+    <!--  Imagen PNG de la fecha -->
+    <section class="caja-imagen-independiente">
+      <img src="canva/asset/fecha.png" alt="Detalle gráfico" class="img-independiente">
     </section>
 
     <!-- B. Cuenta regresiva -->
@@ -205,7 +193,10 @@
       <div class="contenedor-imagen-ritmo" style="margin-top: 15px;">
         <img src="canva/asset/musica.png" alt="Detalle Musical" class="img-balanceo-musical">
       </div>
-      <button class="btn-seccion texto-seccion-bloque" style="margin-top: 15px;">Recomendar Canción</button>
+      
+         <a href="https://wa.me/5611848107?text=los%20aplausos%20en%20los%20quesos%20suenan%20mejor" target="_blank" rel="noopener noreferrer" class="btn-seccion texto-seccion-bloque btn-recomendar-cancion" style="margin-top: 15px; display: inline-block;">
+  Recomendar Canción
+</a>
     </section>
 
     <!-- G. Frase Final -->
@@ -247,18 +238,30 @@
     </section>
 
     <!-- Sección final para el botón de Confirmar Asistencia -->
-    <section class="caja-contenido caja-boton-final-centrado">
-      <a href="URL_DE_CONFIRMACION" target="_blank" rel="noopener noreferrer" class="btn-encabezado btn-grande-final">
-        <span style="font-family: 'Playfair Display', serif !important; text-transform: none !important;">Confirmar Asistencia</span>
+ 
+<!-- Sección final para confirmar asistencia por WhatsApp -->
+    <section class="caja-contenido seccion-confirmacion-final">
+      <p class="texto-confirmacion-final" style="color: #225685;">
+        Confirma tu asistencia para prepar cada detalle.
+      </p>
+      <p class="subtexto-confirmacion-final">
+       Confirmar antes del 10 DE MAYO DEL 2027.
+      </p>
+      <a href="https://wa.me/5611848107?text=te%20doy%20tus%20tacos%20de%20moronga%20en%20los%20quesos" target="_blank" rel="noopener noreferrer" class="btn-encabezado btn-whatsapp-final">
+        <svg class="icono-whatsapp-btn" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+          <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.453 3.484 1.328 5.016l-1.391 5.078 5.203-1.359c1.469.797 3.125 1.219 4.828 1.219 5.516 0 9.969-4.453 9.969-9.969s-4.453-9.984-9.969-9.984zm5.828 14.141c-.25.703-1.438 1.344-1.984 1.422-.516.078-1.172.109-1.891-.125-.438-.141-1-.328-1.734-.641-3.047-1.313-5.031-4.375-5.188-4.578-.156-.203-1.234-1.641-1.234-3.125s.781-2.219 1.063-2.516c.281-.297.609-.375.813-.375.203 0 .406 0 .578.016.188.016.438-.063.688.516.25.594.859 2.094.938 2.25.078.156.125.344.016.547-.109.203-.156.328-.313.516-.156.188-.328.406-.469.547-.156.156-.328.328-.141.641.188.313.828 1.359 1.766 2.188 1.219 1.078 2.234 1.422 2.547 1.578.313.156.5.125.688-.078.188-.203.781-.906.984-1.219.203-.313.422-.266.703-.156.281.109 1.797.844 2.109 1 .313.156.516.234.594.375.078.141.078.813-.172 1.516z"/>
+        </svg>
+        <span>Confirmar Asistencia</span>
       </a>
     </section>
+  
   </main>
 
   <!-- 5. SCRIPTS JAVASCRIPT -->
-  <script>
+<script>
     document.addEventListener("DOMContentLoaded", function() {
       // 1. Cuenta Regresiva
-      const fechaEvento = new Date(2027, 4, 15, 17, 1, 1).getTime();
+      const fechaEvento = new Date(2027, 4, 22, 17, 1, 1).getTime();
       const temporizador = setInterval(function() {
         const ahora = new Date().getTime();
         const diferencia = fechaEvento - ahora;
@@ -285,59 +288,7 @@
         document.getElementById("segundos").innerText = String(segundos).padStart(2, '0');
       }, 1000);
 
-      // 2. Reproductor de Música
-      const audio = document.getElementById("miAudio");
-      const btnPlayPause = document.getElementById("btnPlayPause");
-      const iconoPlay = document.getElementById("iconoPlay");
-      const iconoPause = document.getElementById("iconoPause");
-      const barraProgreso = document.getElementById("barraProgreso");
-      const contenedorProgreso = document.getElementById("contenedorProgreso");
-      const anclaBotonAudio = document.getElementById("anclaBotonAudio");
-
-      audio.load();
-
-      btnPlayPause.addEventListener("click", (e) => {
-        e.stopPropagation();
-        if (audio.paused) {
-          audio.play().then(() => {
-            iconoPlay.classList.add("oculto");
-            iconoPause.classList.remove("oculto");
-          }).catch(err => console.log("Reproducción bloqueada:", err));
-        } else {
-          audio.pause();
-          iconoPlay.classList.remove("oculto");
-          iconoPause.classList.add("oculto");
-        }
-      });
-
-      audio.addEventListener("timeupdate", () => {
-        if (audio.duration && !isNaN(audio.duration)) {
-          const porcentaje = (audio.currentTime / audio.duration) * 100;
-          barraProgreso.style.width = porcentaje + "%";
-        }
-      });
-
-      contenedorProgreso.addEventListener("click", (e) => {
-        const rect = contenedorProgreso.getBoundingClientRect();
-        const clickX = e.clientX - rect.left;
-        if (audio.duration && !isNaN(audio.duration)) {
-          audio.currentTime = (clickX / rect.width) * audio.duration;
-        }
-      });
-
-      // Control del botón de audio flotante al hacer scroll
-      window.addEventListener("scroll", () => {
-        if (anclaBotonAudio) {
-          const posicionScroll = window.scrollY;
-          if (posicionScroll > 750) {
-            btnPlayPause.classList.add("fijo-en-header");
-          } else {
-            btnPlayPause.classList.remove("fijo-en-header");
-          }
-        }
-      });
-
-      // 3. IntersectionObserver para Animación Scroll
+      // 2. IntersectionObserver para Animación Scroll
       const textosAnimados = document.querySelectorAll('.texto-seccion-bloque');
       const opcionesObservador = { root: null, threshold: 0.2 };
 
@@ -353,17 +304,24 @@
 
       const observador = new IntersectionObserver(callbackObservador, opcionesObservador);
       textosAnimados.forEach(texto => observador.observe(texto));
-    });
 
-    // 4. Lógica de Apertura de la Carta / Portada y Desbloqueo de Scroll
-    document.addEventListener('DOMContentLoaded', () => {
+      // 3. Apertura de la Carta / Portada + Inicio de Música
       const btnAbrir = document.getElementById('btnAbrirInvitacion');
       const contenedorBtnAbrir = document.getElementById('contenedorBtnAbrir');
       const pantallaEntrada = document.getElementById('pantallaEntrada');
       const btnConfirmar = document.getElementById('btnConfirmarHeader');
+      const audio = document.getElementById("miAudio");
+
+      if (audio) {
+        audio.load();
+      }
 
       if (btnAbrir) {
         btnAbrir.addEventListener('click', () => {
+          if (audio) {
+            audio.play().catch(err => console.log("Reproducción bloqueada:", err));
+          }
+
           document.body.classList.remove("scroll-bloqueado");
           document.documentElement.classList.remove("scroll-bloqueado");
           document.body.style.overflow = "auto";
@@ -390,7 +348,7 @@
       }
     });
 
-    // 5. Forzar que la página siempre suba al recargar
+    // 4. Forzar que la página siempre suba al recargar
     if ('scrollRestoration' in history) {
       history.scrollRestoration = 'manual';
     }

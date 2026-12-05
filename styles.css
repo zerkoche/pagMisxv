@@ -174,7 +174,48 @@ body {
   transform: translateY(-2px);
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
 }
+/* ==========================================
+   SECCIÓN INDEPENDIENTE PARA IMAGEN PNG
+   ========================================== */
+.caja-imagen-independiente {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  
+  /* Medidas y separación iguales al resto del diseño */
+  margin: 45px auto;
+  padding: 30px 20px;
+  max-width: 600px;
+  width: 100%;
 
+  /* PROPIEDADES INDEPENDIENTES (Edita esto sin afectar otras cajas) */
+  background-color: rgba(255, 255, 255, 0.96); /* Cambia el color o hazlo 'transparent' */
+  border: 1px solid rgba(226, 232, 240, 0.7);  /* Modifica grosor, estilo o color de orilla */
+  border-radius: 10px;                         /* Ajusta el redondeado de las esquinas */
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);  /* Sombra sutil */
+}
+
+.img-independiente {
+  width: 100%;
+  max-width: 450px; /* Controla qué tan grande se ve el PNG dentro de la caja */
+  height: auto;
+  object-fit: contain; /* Respeta la transparencia y proporciones del PNG sin recortes */
+  display: block;
+}
+
+/* Ajuste responsivo para celulares */
+@media (max-width: 600px) {
+  .caja-imagen-independiente {
+    padding: 20px 15px;
+    margin: 35px auto;
+  }
+
+  .img-independiente {
+    max-width: 280px; /* Tamaño adaptado a pantalla móvil */
+  }
+}
 
 /* ==========================================
    5. CONTENEDOR PRINCIPAL Y CAJAS
@@ -624,7 +665,78 @@ body {
   flex: 1;
   max-width: 150px;
 }
+/* ==========================================
+   SECCIÓN FINAL DE CONFIRMACIÓN POR WHATSAPP
+   ========================================== */
+.seccion-confirmacion-final {
+  gap: 18px;
+}
 
+.texto-confirmacion-final {
+  font-family: 'Playfair Display', serif !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  font-size: 1.05rem;
+  line-height: 1.65;
+  max-width: 460px;
+  text-align: center;
+}
+
+.btn-whatsapp-final {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 10px;
+  font-family: 'Playfair Display', serif !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  font-size: 1rem !important;
+  letter-spacing: 0.5px !important;
+  text-transform: none !important;
+  padding: 13px 28px !important;
+  border-radius: 8px;
+}
+
+.btn-whatsapp-final span {
+  font-family: 'Playfair Display', serif !important;
+  font-weight: 400 !important;
+  text-transform: none !important;
+}
+
+.icono-whatsapp-btn {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 600px) {
+  .texto-confirmacion-final {
+    font-size: 0.96rem;
+  }
+
+  .btn-whatsapp-final {
+    width: 100%;
+    max-width: 300px;
+    padding: 12px 22px !important;
+  }
+}
+.subtexto-confirmacion-final {
+  font-family: 'Playfair Display', serif !important;
+  font-weight: 400 !important;
+  font-style: italic !important;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: #5a6b7c;
+  max-width: 420px;
+  text-align: center;
+  margin-top: -8px;
+}
+
+@media (max-width: 600px) {
+  .subtexto-confirmacion-final {
+    font-size: 0.82rem;
+  }
+}
 
 /* ==========================================
    13. INTERACTIVIDAD PORTADA Y HEADER

@@ -18,7 +18,7 @@
   <img src="canva/asset/disco2.gif" alt="" class="gif-fondo gif-esquina-superior-derecha">
   <img src="canva/asset/disco2.gif" alt="" class="gif-fondo gif-esquina-inferior-izquierda">
 
-<!-- 2. ENCABEZADO FIJO CON IMÁGENES DIFERENCIADAS -->
+<!-- 2. ENCABEZADO  -->
   <header class="encabezado-fijo">
     <!-- Imagen para Escritorio -->
     <img src="canva/asset/header E.jpg" alt="Mis XV Años - Mia Nahomi" class="img-header-desktop">
@@ -242,22 +242,47 @@
 <!-- Sección final para confirmar asistencia por WhatsApp -->
     <section class="caja-contenido seccion-confirmacion-final">
       <p class="texto-confirmacion-final" style="color: #225685;">
-        Confirma tu asistencia para prepar cada detalle.
+        Confirma tu asistencia para preparar cada detalle.
    <br>
        Confirmar antes del 10 DE MAYO DEL 2027.
       </p>
-      <a href=https://wa.me/5611848107?text=HOLA%20CONFIRMO%20MI%20ASISTENCIA%20PARA%20ACOMPA%C3%91ARTE%20A%20BRILLAR%20EN%20TU%20NOCHE" target="_blank" rel="noopener noreferrer" class="btn-encabezado btn-whatsapp-final">
-        <svg class="icono-whatsapp-btn" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
-          <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.453 3.484 1.328 5.016l-1.391 5.078 5.203-1.359c1.469.797 3.125 1.219 4.828 1.219 5.516 0 9.969-4.453 9.969-9.969s-4.453-9.984-9.969-9.984zm5.828 14.141c-.25.703-1.438 1.344-1.984 1.422-.516.078-1.172.109-1.891-.125-.438-.141-1-.328-1.734-.641-3.047-1.313-5.031-4.375-5.188-4.578-.156-.203-1.234-1.641-1.234-3.125s.781-2.219 1.063-2.516c.281-.297.609-.375.813-.375.203 0 .406 0 .578.016.188.016.438-.063.688.516.25.594.859 2.094.938 2.25.078.156.125.344.016.547-.109.203-.156.328-.313.516-.156.188-.328.406-.469.547-.156.156-.328.328-.141.641.188.313.828 1.359 1.766 2.188 1.219 1.078 2.234 1.422 2.547 1.578.313.156.5.125.688-.078.188-.203.781-.906.984-1.219.203-.313.422-.266.703-.156.281.109 1.797.844 2.109 1 .313.156.516.234.594.375.078.141.078.813-.172 1.516z"/>
-        </svg>
-        <span>Confirmar Asistencia</span>
-      </a>
+      <a href="https://wa.me/5611848107?text=HOLA%20CONFIRMO%20MI%20ASISTENCIA%20PARA%20ACOMPA%C3%91ARTE%20A%20BRILLAR%20EN%20TU%20NOCHE%0ANOMBRE%20%3A%0AFAMILIA%3A" 
+      id="btnConfirmarWhatsApp"
+      target="_blank" 
+      rel="noopener noreferrer" 
+      class="btn-encabezado btn-whatsapp-final">
+     <svg class="icono-whatsapp-btn" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+    <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.453 3.484 1.328 5.016l-1.391 5.078 5.203-1.359c1.469.797 3.125 1.219 4.828 1.219 5.516 0 9.969-4.453 9.969-9.969s-4.453-9.984-9.969-9.984zm5.828 14.141c-.25.703-1.438 1.344-1.984 1.422-.516.078-1.172.109-1.891-.125-.438-.141-1-.328-1.734-.641-3.047-1.313-5.031-4.375-5.188-4.578-.156-.203-1.234-1.641-1.234-3.125s.781-2.219 1.063-2.516c.281-.297.609-.375.813-.375.203 0 .406 0 .578.016.188.016.438-.063.688.516.25.594.859 2.094.938 2.25.078.156.125.344.016.547-.109.203-.156.328-.313.516-.156.188-.328.406-.469.547-.156.156-.328.328-.141.641.188.313.828 1.359 1.766 2.188 1.219 1.078 2.234 1.422 2.547 1.578.313.156.5.125.688-.078.188-.203.781-.906.984-1.219.203-.313.422-.266.703-.156.281.109 1.797.844 2109 1 .313.156.516.234.594.375.078.141.078.813-.172 1.516z"/>
+  </svg>
+  <span>Confirmar Asistencia</span>
+</a>
     </section>
   
   </main>
 
   <!-- 5. SCRIPTS JAVASCRIPT -->
+   
 <script>
+  // Fecha límite para confirmar asistencia: Año, Mes (0 = Enero), Día, Hora, Minuto, Segundo
+const fechaLimiteConfirmacion = new Date(2027, 4, 10, 23, 59, 59).getTime();
+const btnConfirmarWA = document.getElementById("btnConfirmarWhatsApp");
+
+if (btnConfirmarWA && Date.now() > fechaLimiteConfirmacion) {
+  // 1. Elimina el enlace y bloquea cualquier clic
+  btnConfirmarWA.removeAttribute("href");
+  btnConfirmarWA.classList.add("btn-deshabilitado");
+
+  // 2. Cambia el texto del botón (opcional)
+  const textoSpan = btnConfirmarWA.querySelector("span");
+  if (textoSpan) {
+    textoSpan.innerText = "Confirmación Cerrada";
+  }
+
+  // 3. Evita navegación por si alguien intenta activarlo
+  btnConfirmarWA.addEventListener("click", function(e) {
+    e.preventDefault();
+  });
+}
     document.addEventListener("DOMContentLoaded", function() {
       // 1. Cuenta Regresiva
       const fechaEvento = new Date(2027, 4, 22, 17, 1, 1).getTime();

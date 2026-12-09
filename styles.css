@@ -1,5 +1,5 @@
 /* ==========================================
-   1. FUENTES Y RESETEO GLOBAL
+1. FUENTES Y RESETEO GLOBAL
    ========================================== */
 @import url('https://fonts.googleapis.com/css2?family=Alex+Brush&family=Allura&family=Cinzel+Decorative:wght@400;700&family=Great+Vibes&family=Parisienne&family=Pinyon+Script&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Sacramento&display=swap');
 @font-face {
@@ -33,7 +33,7 @@ body {
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  background-attachment: fixed; /* Mantiene la imagen estática y fija al hacer scroll */
+  background-attachment: fixed;
   color: #333333;
   line-height: 1.6;
   padding-bottom: 40px;
@@ -42,18 +42,15 @@ body {
 /* Ajustes y cambio de imagen para dispositivos MÓVILES */
 @media (max-width: 600px) {
   body {
-    /* Imagen de fondo exclusiva para MÓVIL 
-       (Recuerda cambiar 'fondo-movil.jpg' por el nombre real de tu archivo de celular) */
     background-image: url('canva/asset/newbgM.jpg');
     background-size: cover;
     background-position: center;
-    background-attachment: fixed !important; /* Mantiene el efecto fijo también en celulares */
+    background-attachment: fixed !important;
   }
 }
 
-
 /* ==========================================
-   2. DECORACIÓN / GIFS DE FONDO
+2. DECORACIÓN / GIFS DE FONDO
    ========================================== */
 .gif-fondo {
   position: fixed;
@@ -78,23 +75,36 @@ body {
   height: auto;
 }
 
-
 /* ==========================================
-   3. ENCABEZADO FIJO
+3. ENCABEZADO FIJO CON IMÁGENES
    ========================================== */
 .encabezado-fijo {
   position: relative;
   width: 100%;
-  min-height: 190px; 
+  height: 190px !important;
+  min-height: 190px !important;
   background-color: #f2f2f2;
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
   z-index: 1000;
-  padding: 30px 20px 50px 20px;
+  padding: 0 !important;
   display: flex;
-  flex-direction: column;
-  align-items: center;
   justify-content: center;
-  overflow: visible !important;
+  align-items: center;
+  overflow: hidden !important;
+}
+
+.img-header-desktop {
+  width: 100%;
+  height: 100%;
+  object-fit: cover !important;
+  display: block;
+}
+
+.img-header-mobile {
+  display: none;
+  width: 100%;
+  height: 100%;
+  object-fit: cover !important;
 }
 
 .bloque-titulos-encabezado {
@@ -107,7 +117,7 @@ body {
 }
 
 .titulo-pequeno {
-  font-size: 1.5rem; 
+  font-size: 1.5rem;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 2.5px;
@@ -123,12 +133,11 @@ body {
   color: #1a202c;
   line-height: 1.1;
   letter-spacing: 1.5px;
-  text-shadow: 0 1px 2px rgba(0,0,0,0.05);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
 }
 
-
 /* ==========================================
-   4. BOTONES Y ESTILOS PLATEADOS
+4. BOTONES Y ESTILOS PLATEADOS
    ========================================== */
 .btn-encabezado {
   background: linear-gradient(135deg, #f7f9fa 0%, #e2e8f0 50%, #cbd5e0 100%);
@@ -153,9 +162,9 @@ body {
   background: linear-gradient(135deg, #fbfcfd 0%, #edf2f7 60%, #e2e8f0 100%);
   color: #2d3748;
   border: 1px solid #cbd5e0;
-  padding: 8px 18px; 
+  padding: 8px 18px;
   font-family: 'Playfair Display', serif;
-  font-size: 0.78rem; 
+  font-size: 0.78rem;
   font-weight: bold;
   letter-spacing: 1.2px;
   text-transform: uppercase;
@@ -166,7 +175,7 @@ body {
   text-decoration: none;
 }
 
-.btn-encabezado:hover, 
+.btn-encabezado:hover,
 .btn-seccion:hover {
   background: linear-gradient(135deg, #ffffff 0%, #f4f6f8 50%, #e2e8f0 100%);
   border-color: #a0aec0;
@@ -174,6 +183,16 @@ body {
   transform: translateY(-2px);
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
 }
+
+.btn-deshabilitado {
+  opacity: 0.55 !important;
+  pointer-events: none !important;
+  cursor: not-allowed !important;
+  filter: grayscale(80%);
+  transform: none !important;
+  box-shadow: none !important;
+}
+
 /* ==========================================
    SECCIÓN INDEPENDIENTE PARA IMAGEN PNG
    ========================================== */
@@ -183,29 +202,24 @@ body {
   align-items: center;
   justify-content: center;
   text-align: center;
-  
-  /* Medidas y separación iguales al resto del diseño */
   margin: 45px auto;
   padding: 30px 20px;
   max-width: 600px;
   width: 100%;
-
-  /* PROPIEDADES INDEPENDIENTES (Edita esto sin afectar otras cajas) */
-  background-color: rgba(255, 255, 255, 0.96); /* Cambia el color o hazlo 'transparent' */
-  border: 1px solid rgba(226, 232, 240, 0.7);  /* Modifica grosor, estilo o color de orilla */
-  border-radius: 10px;                         /* Ajusta el redondeado de las esquinas */
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);  /* Sombra sutil */
+  background-color: rgba(255, 255, 255, 0.96);
+  border: 1px solid rgba(226, 232, 240, 0.7);
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
 }
 
 .img-independiente {
   width: 100%;
-  max-width: 450px; /* Controla qué tan grande se ve el PNG dentro de la caja */
+  max-width: 450px;
   height: auto;
-  object-fit: contain; /* Respeta la transparencia y proporciones del PNG sin recortes */
+  object-fit: contain;
   display: block;
 }
 
-/* Ajuste responsivo para celulares */
 @media (max-width: 600px) {
   .caja-imagen-independiente {
     padding: 20px 15px;
@@ -213,12 +227,12 @@ body {
   }
 
   .img-independiente {
-    max-width: 280px; /* Tamaño adaptado a pantalla móvil */
+    max-width: 280px;
   }
 }
 
 /* ==========================================
-   5. CONTENEDOR PRINCIPAL Y CAJAS
+5. CONTENEDOR PRINCIPAL Y CAJAS
    ========================================== */
 .contenedor-principal {
   margin-top: 0;
@@ -240,10 +254,10 @@ body {
   background-color: rgba(255, 255, 255, 0.444);
   border: 1px solid rgba(226, 232, 240, 0.366);
   border-radius: 10px;
-  box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
 }
 
-.caja-contenido h2, 
+.caja-contenido h2,
 .caja-contenido h3 {
   font-family: 'Playfair Display', serif;
   font-size: 1.2rem;
@@ -263,9 +277,8 @@ body {
   gap: 15px;
 }
 
-
 /* ==========================================
-   6. CARRUSEL 1 (Hacia la derecha - Lento, unido, completo)
+6. CARRUSEL 1 (Hacia la derecha)
    ========================================== */
 .carrusel-contenedor {
   width: 100%;
@@ -285,10 +298,6 @@ body {
   width: max-content;
   animation: desplazarDerecha 55s linear infinite;
 }
-/*
-.carrusel-contenedor:hover .carrusel-track {
-  animation-play-state: paused;
-}*/
 
 .carrusel-item {
   flex: 0 0 240px;
@@ -314,9 +323,8 @@ body {
   100% { transform: translateX(-50%); }
 }
 
-
 /* ==========================================
-   7. CARRUSEL 2 (Hacia la izquierda - Lento, unido, completo)
+7. CARRUSEL 2 (Hacia la izquierda)
    ========================================== */
 .carrusel-contenedor-2 {
   width: 100%;
@@ -336,11 +344,7 @@ body {
   width: max-content;
   animation: deslizarIzquierdaUnico 55s linear infinite;
 }
-/*
-.carrusel-contenedor-2:hover .carrusel-track-2 {
-  animation-play-state: paused;
-}
-*/
+
 .carrusel-item-2 {
   flex: 0 0 240px;
   height: 340px;
@@ -365,16 +369,15 @@ body {
   100% { transform: translateX(0); }
 }
 
-
 /* ==========================================
-   8. TIPOGRAFÍAS Y TEXTOS
+8. TIPOGRAFÍAS Y TEXTOS
    ========================================== */
 .efecto-maquina,
 .texto-seccion-bloque,
 .caja-texto-boton .texto-seccion-bloque {
   font-family: 'Playfair Display', serif;
-  font-size: 1.02rem; 
-  font-weight: 500;   
+  font-size: 1.02rem;
+  font-weight: 500;
   font-style: italic;
   line-height: 1.7;
   color: #2d3748;
@@ -385,7 +388,7 @@ body {
 .caja-texto-boton .texto-seccion-bloque {
   opacity: 0;
   transform: translateY(30px);
-  transition: opacity 1.2s cubic-bezier(0.16, 1, 0.3, 1), 
+  transition: opacity 1.2s cubic-bezier(0.16, 1, 0.3, 1),
               transform 1.2s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
@@ -426,9 +429,8 @@ body {
   margin-top: 4px;
 }
 
-
 /* ==========================================
-   9. IMÁGENES Y CONTENEDORES VISUALES
+9. IMÁGENES Y CONTENEDORES VISUALES
    ========================================== */
 .caja-imagen {
   flex: 0 0 35%;
@@ -452,7 +454,7 @@ body {
 
 .img-balanceo-musical {
   width: 100%;
-  max-width: 170px; 
+  max-width: 170px;
   height: auto;
   display: block;
   border-radius: 8px;
@@ -469,9 +471,8 @@ body {
   100% { transform: rotate(0deg); }
 }
 
-
 /* ==========================================
-   10. REPRODUCTOR DE AUDIO
+10. REPRODUCTOR DE AUDIO
    ========================================== */
 .reproductor-minimalista {
   display: flex;
@@ -483,72 +484,12 @@ body {
   padding: 10px 0;
 }
 
-.contenedor-progreso {
-  width: 100%;
-  height: 4px;
-  background-color: rgba(203, 213, 225, 0.6);
-  border-radius: 2px;
-  cursor: pointer;
-  overflow: hidden;
-  margin-bottom: 12px;
-  position: relative;
-}
-
-.barra-progreso {
-  width: 0%;
-  height: 100%;
-  background-color: #4a5568;
-  border-radius: 2px;
-  transition: width 0.1s linear;
-}
-
-.btn-play-minimalista {
-  background-color: rgba(255, 255, 255, 0.95);
-  border: 1px solid rgba(203, 213, 225, 0.8);
-  width: 48px;
-  height: 48px;
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  cursor: pointer;
-  color: #1a202c;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
-  transition: transform 0.2s ease, background-color 0.2s ease;
-  z-index: 999;
-}
-
-.btn-play-minimalista:hover {
-  transform: scale(1.08);
-  background-color: #ffffff;
-}
-
-.btn-play-minimalista.fijo-en-header {
-  position: fixed;
-  top: 25px;
-  right: 25px;
-  z-index: 10001;
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
-  animation: flotarBoton 0.3s ease-out;
-}
-
-@keyframes flotarBoton {
-  from { opacity: 0; transform: scale(0.8); }
-  to { opacity: 1; transform: scale(1); }
-}
-
-.icono-reproductor {
-  width: 22px;
-  height: 22px;
-}
-
 .oculto {
   display: none !important;
 }
 
-
 /* ==========================================
-   11. CUENTA REGRESIVA
+11. CUENTA REGRESIVA
    ========================================== */
 .cuenta-regresiva {
   display: flex;
@@ -587,9 +528,8 @@ body {
   letter-spacing: 0.5px;
 }
 
-
 /* ==========================================
-   12. GALERÍA DE BOTONES Y MESA DE REGALOS
+12. GALERÍA DE BOTONES Y MESA DE REGALOS
    ========================================== */
 .galeria-botones-adaptable {
   display: flex;
@@ -631,7 +571,7 @@ body {
   margin-top: 8px;
   font-size: 1.05rem;
   font-weight: 700;
-  color: #1a202c;
+  color: #1a202c91;
   text-align: center;
 }
 
@@ -665,6 +605,7 @@ body {
   flex: 1;
   max-width: 150px;
 }
+
 /* ==========================================
    SECCIÓN FINAL DE CONFIRMACIÓN POR WHATSAPP
    ========================================== */
@@ -709,17 +650,6 @@ body {
   flex-shrink: 0;
 }
 
-@media (max-width: 600px) {
-  .texto-confirmacion-final {
-    font-size: 0.96rem;
-  }
-
-  .btn-whatsapp-final {
-    width: 100%;
-    max-width: 300px;
-    padding: 12px 22px !important;
-  }
-}
 .subtexto-confirmacion-final {
   font-family: 'Playfair Display', serif !important;
   font-weight: 400 !important;
@@ -733,13 +663,23 @@ body {
 }
 
 @media (max-width: 600px) {
+  .texto-confirmacion-final {
+    font-size: 0.96rem;
+  }
+
+  .btn-whatsapp-final {
+    width: 100%;
+    max-width: 300px;
+    padding: 12px 22px !important;
+  }
+
   .subtexto-confirmacion-final {
     font-size: 0.82rem;
   }
 }
 
 /* ==========================================
-   13. INTERACTIVIDAD PORTADA Y HEADER
+13. INTERACTIVIDAD PORTADA Y HEADER
    ========================================== */
 .btn-encabezado.oculto-inicio {
   opacity: 0;
@@ -810,12 +750,12 @@ body {
 
 .btn-grande-final {
   font-family: 'Playfair Display', serif !important;
-  font-size: 1rem;       
-  padding: 16px 36px;    
-  letter-spacing: 2.5px; 
-  font-weight: 800;      
-  border-radius: 8px;    
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08); 
+  font-size: 1rem;
+  padding: 16px 36px;
+  letter-spacing: 2.5px;
+  font-weight: 800;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
   display: inline-block;
   text-align: center;
   text-decoration: none;
@@ -854,8 +794,6 @@ body {
   padding: 20px;
 }
 
-
-/* Contenedor exacto adaptado a la foto horizontal */
 .contenedor-foto-portada section {
   display: inline-flex !important;
   justify-content: center !important;
@@ -874,42 +812,186 @@ body {
   margin: 0 !important;
 }
 
-/* Imagen rotada y ajustada sin contenedores forzados */
 #fotoportada {
   transform: rotate(-90deg) !important;
-  width: 75vh !important;       /* Ajusta este valor si la quieres un poco más grande o chica */
+  width: 75vh !important;
   height: auto !important;
   max-width: 90vw !important;
   max-height: 90vh !important;
-  object-fit: contain !important; 
+  object-fit: contain !important;
   display: block !important;
   border-radius: 0px !important;
   box-shadow: none !important;
 }
+
 .pantalla-portada-carta.deslizar-abajo {
   transform: translateY(100vh);
   opacity: 0;
   pointer-events: none;
 }
 
+/* ==========================================
+14. OVERLAY DE DATOS BANCARIOS Y BOTÓN COPIAR
+   ========================================== */
+.modal-bancos {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(15, 23, 42, 0.55);
+  backdrop-filter: blur(4px);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 10002;
+}
+
+.modal-bancos.activo {
+  display: flex;
+}
+
+.modal-bancos-contenido {
+  position: relative;
+  width: 100%;
+  max-width: 460px;
+  max-height: 88vh;
+  overflow-y: auto;
+  background-color: rgba(255, 255, 255, 0.96);
+  border: 1px solid rgba(184, 196, 208, 0.9);
+  border-radius: 12px;
+  padding: 28px 22px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.14);
+  font-family: 'Playfair Display', serif;
+  color: #1a202c;
+}
+
+.modal-bancos-cerrar {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  background: transparent;
+  border: none;
+  font-size: 1.6rem;
+  line-height: 1;
+  color: #4a5568;
+  cursor: pointer;
+  padding: 4px 8px;
+}
+
+.modal-bancos-cerrar:hover {
+  color: #1a202c;
+}
+
+.modal-bancos-titulo {
+  font-family: 'Playfair Display', serif !important;
+  font-weight: 400 !important;
+  font-size: 1.4rem;
+  color: #225685;
+  text-align: center;
+  margin: 0 0 8px 0;
+}
+
+.modal-bancos-subtexto {
+  font-family: 'Playfair Display', serif !important;
+  font-weight: 400 !important;
+  font-size: 0.92rem;
+  color: #4a5568;
+  text-align: center;
+  margin: 0 0 20px 0;
+  line-height: 1.5;
+}
+
+.dato-bancario-item {
+  border-top: 1px solid #e2e8f0;
+  padding: 14px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.dato-bancario-item:last-child {
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.dato-bancario-etiqueta {
+  font-family: 'Playfair Display', serif !important;
+  font-weight: 400 !important;
+  font-size: 0.82rem;
+  color: #64748b;
+  letter-spacing: 0.6px;
+}
+
+.dato-bancario-valor {
+  font-family: 'Playfair Display', serif !important;
+  font-weight: 400 !important;
+  font-size: 1rem;
+  color: #1a202c;
+  margin: 0;
+  word-break: break-all;
+  text-align: center;
+}
+
+.btn-copiar {
+  background: linear-gradient(135deg, #fbfcfd 0%, #edf2f7 55%, #dbe3ec 100%);
+  color: #1a202c;
+  border: 1px solid #b8c4d0;
+  padding: 7px 18px;
+  min-width: 96px;
+  font-family: 'Playfair Display', serif !important;
+  font-size: 0.84rem;
+  font-weight: 500;
+  font-style: normal;
+  letter-spacing: 0.8px;
+  text-transform: none;
+  cursor: pointer;
+  border-radius: 7px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease, border-color 0.25s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-copiar:hover {
+  background: linear-gradient(135deg, #ffffff 0%, #f4f6f9 55%, #e2e8f0 100%);
+  border-color: #94a3b8;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+}
+
+.btn-copiar:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.04);
+}
 
 /* ==========================================
-   14. MEDIA QUERIES (RESPONSIVE MÓVIL)
+15. MEDIA QUERIES (RESPONSIVE MÓVIL)
    ========================================== */
 @media (max-width: 600px) {
   .encabezado-fijo {
-    min-height: 150px; 
-    padding: 15px 10px 35px 10px;
-    overflow: visible !important;
+    height: 150px !important;
+    min-height: 150px !important;
+    padding: 0 !important;
+  }
+
+  .img-header-desktop {
+    display: none !important;
+  }
+
+  .img-header-mobile {
+    display: block !important;
+    width: 100%;
+    height: 100%;
+    object-fit: cover !important;
   }
 
   .titulo-pequeno {
-    font-size: 1.3rem; 
+    font-size: 1.3rem;
     letter-spacing: 1.5px;
   }
 
   .subtitulo-grande {
-    font-size: 2.4rem; 
+    font-size: 2.4rem;
     font-weight: 700;
   }
 
@@ -927,7 +1009,7 @@ body {
     padding: 20px 15px;
   }
 
-  .caja-contenido h2, 
+  .caja-contenido h2,
   .caja-contenido h3 {
     font-size: 1.15rem;
     font-weight: 700;
@@ -959,7 +1041,7 @@ body {
     font-size: 1.5rem;
     font-weight: 700;
   }
-  
+
   .titulo-seccion-elegante {
     font-size: 1.9rem;
     font-weight: normal;
@@ -987,7 +1069,7 @@ body {
   .contenedor-dos-botones {
     gap: 12px;
   }
-  
+
   .contenedor-dos-botones .tarjeta-boton {
     max-width: 44%;
   }
@@ -995,7 +1077,7 @@ body {
   .contenedor-dos-botones .img-boton {
     max-height: 100px;
   }
-  
+
   .contenedor-dos-botones .texto-boton {
     font-size: 0.9rem;
   }
@@ -1038,14 +1120,20 @@ body {
   }
 
   .btn-grande-final {
-    font-size: 0.95rem;  
-    padding: 14px 28px;  
-    width: 90%;          
+    font-size: 0.95rem;
+    padding: 14px 28px;
+    width: 90%;
     max-width: 300px;
   }
 
   .caja-contenido .caja-texto p {
     font-size: 0.95rem;
+  }
+
+  .btn-copiar {
+    padding: 7px 16px;
+    min-width: 90px;
+    font-size: 0.8rem;
   }
 }
 
@@ -1057,56 +1145,4 @@ button,
 a.tarjeta-boton {
   font-family: 'Playfair Display', serif !important;
   letter-spacing: 1px;
-}
-/* ==========================================
-   ESTILOS AJUSTADOS PARA EL HEADER CON IMÁGENES
-   ========================================== */
-.encabezado-fijo {
-  position: relative;
-  width: 100%;
-  height: 190px !important;       /* Altura exacta del header anterior en escritorio */
-  min-height: 190px !important;
-  background-color: #f2f2f2;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
-  z-index: 1000;
-  padding: 0 !important;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  overflow: hidden !important;
-}
-
-/* Imagen de escritorio ajustada al tamaño exacto */
-.img-header-desktop {
-  width: 100%;
-  height: 100%;
-  object-fit: cover !important;     /* Llena el espacio perfectamente sin deformar */
-  display: block;
-}
-
-.img-header-mobile {
-  display: none;
-  width: 100%;
-  height: 100%;
-  object-fit: cover !important;
-}
-
-/* En dispositivos móviles (menor a 600px), ajustamos a la altura anterior de 150px */
-@media (max-width: 600px) {
-  .encabezado-fijo {
-    height: 150px !important;     /* Altura exacta del header anterior en móvil */
-    min-height: 150px !important;
-    padding: 0 !important;
-  }
-
-  .img-header-desktop {
-    display: none !important;
-  }
-  
-  .img-header-mobile {
-    display: block !important;
-    width: 100%;
-    height: 100%;
-    object-fit: cover !important;
-  }
 }

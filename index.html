@@ -18,11 +18,11 @@
   <img src="canva/asset/disco2.gif" alt="" class="gif-fondo gif-esquina-superior-derecha">
   <img src="canva/asset/disco2.gif" alt="" class="gif-fondo gif-esquina-inferior-izquierda">
 
-<!-- 2. ENCABEZADO  -->
+  <!-- 2. ENCABEZADO -->
   <header class="encabezado-fijo">
     <!-- Imagen para Escritorio -->
     <img src="canva/asset/header E.jpg" alt="Mis XV Años - Mia Nahomi" class="img-header-desktop">
-    
+
     <!-- Imagen para Móvil -->
     <img src="canva/asset/headerM.jpg" alt="Mis XV Años - Mia Nahomi" class="img-header-mobile">
   </header>
@@ -32,7 +32,7 @@
     <h2 class="titulo-cinzel texto-seccion-bloque2" style="color: #225685;"></h2>
     <div class="carrusel-contenedor">
       <div class="carrusel-track">
-        <!-- 11 Imágenes originales -->
+        <!-- Imágenes originales -->
         <div class="carrusel-item"><img src="img/niña1.png" alt="Foto 1"></div>
         <div class="carrusel-item"><img src="img/niña2.png" alt="Foto 2"></div>
         <div class="carrusel-item"><img src="img/niña3.png" alt="Foto 3"></div>
@@ -53,7 +53,6 @@
         <div class="carrusel-item"><img src="img/niña7.png" alt="Foto 7"></div>
         <div class="carrusel-item"><img src="img/niña8.png" alt="Foto 8"></div>
         <div class="carrusel-item"><img src="img/niña9.png" alt="Foto 9"></div>
-
       </div>
     </div>
   </section>
@@ -80,15 +79,17 @@
     <!-- A. Primera caja de texto con efecto máquina y reproductor de audio -->
     <section class="caja-contenido">
       <p class="efecto-maquina" id="textoMaquina" style="color: #225685;">UNA NOCHE, CON MIL ESTRELLAS, DONDE CADA UNA GUARDA UN SUEÑO Y HOY QUIERO COMPARTIR UNO DE LOS MIOS CONTIGO</p>
-      
+
       <!-- Reproductor de audio minimalista -->
       <div class="reproductor-minimalista" style="margin-top: 20px;">
-     <audio id="miAudio" preload="auto" loop>
-        <source src="canva/asset/Cyndi Lauper - Time After Time (Audio).mp3" type="audio/mpeg">
-        Tu navegador no soporta el reproductor de audio.
-      </audio>
+        <audio id="miAudio" preload="auto" loop>
+          <source src="canva/asset/Cyndi Lauper - Time After Time (Audio).mp3" type="audio/mpeg">
+          Tu navegador no soporta el reproductor de audio.
+        </audio>
+      </div>
     </section>
-    <!--  Imagen PNG de la fecha -->
+
+    <!-- Imagen PNG de la fecha -->
     <section class="caja-imagen-independiente">
       <img src="canva/asset/fecha.png" alt="Detalle gráfico" class="img-independiente">
     </section>
@@ -133,11 +134,11 @@
         <h6>18:30 HRS</h6>
       </a>
 
-      <a class="tarjeta-boton">
+      <div class="tarjeta-boton">
         <img src="canva/asset/banquete.png" alt="Icono Banquete" class="img-boton">
         <span class="texto-boton">BANQUETE</span>
         <h6>19:30 HRS</h6>
-      </a>
+      </div>
     </section>
 
     <!-- D. Sección Dress Code -->
@@ -174,17 +175,17 @@
       </div>
     </section>
 
-    <!-- E. Sección Mesa de Regalos / Enlace -->
+    <!-- E. Sección Mesa de Regalos / Enlace (Imagen como disparador del overlay) -->
     <section class="caja-contenido caja-texto-boton">
       <img src="canva/asset/giftblue.png" alt="Decoración regalo" class="img-boton">
       <p class="texto-seccion-bloque" style="color: #225685;">
         Tu presencia es mi mejor regalo. Pero si no sabes qué obsequiarme y deseas tener un detalle conmigo. <br>¡ME HARÍAS MUY FELIZ AYUDÁNDOME A CUMPLIR MIS SUEÑOS!
       </p>
 
-      <a href="datosbancarios.html" rel="noopener noreferrer" class="tarjeta-boton">
-        <img src="canva/asset/MICROFONO.png" alt="Ir a datos bancarios" class="img-boton">
+      <button type="button" id="btnAbrirBancos" class="tarjeta-boton" style="background: transparent; border: none; cursor: pointer;" aria-label="Ver datos bancarios">
+        <img src="canva/asset/MICROFONO.png" alt="Ver datos bancarios" class="img-boton">
         <span class="texto-boton" style="margin-top: 10px;">Da click</span>
-      </a>
+      </button>
     </section>
 
     <!-- F. Sección Canción / Playlist -->
@@ -193,10 +194,10 @@
       <div class="contenedor-imagen-ritmo" style="margin-top: 15px;">
         <img src="canva/asset/musica.png" alt="Detalle Musical" class="img-balanceo-musical">
       </div>
-      
-         <a href="https://wa.me/5611848107?text=%22%C2%A1Hola!%20%20Mi%20sugerencia%20musical%20para%20tu%20noche%20m%C3%A1gica%20es%20%0ACanci%C3%B3n%20%3A%0AArtista%3A" target="_blank" rel="noopener noreferrer" class="btn-seccion texto-seccion-bloque btn-recomendar-cancion" style="margin-top: 15px; display: inline-block;">
-  Recomendar Canción
-</a>
+
+      <a href="https://wa.me/5561479615?text=%22%C2%A1Hola!%20%20Mi%20sugerencia%20musical%20para%20tu%20noche%20m%C3%A1gica%20es%20%0ACanci%C3%B3n%20%3A%0AArtista%3A" target="_blank" rel="noopener noreferrer" class="btn-seccion texto-seccion-bloque btn-recomendar-cancion" style="margin-top: 15px; display: inline-block;">
+        Recomendar Canción
+      </a>
     </section>
 
     <!-- G. Frase Final -->
@@ -211,7 +212,7 @@
       <h2 class="titulo-cinzel texto-seccion-bloque2" style="color: #225685;"></h2>
       <div class="carrusel-contenedor-2">
         <div class="carrusel-track-2">
-          <!-- 11 Imágenes originales -->
+          <!-- Imágenes originales -->
           <div class="carrusel-item-2"><img src="img/niña1.png" alt="Foto 1"></div>
           <div class="carrusel-item-2"><img src="img/niña2.png" alt="Foto 2"></div>
           <div class="carrusel-item-2"><img src="img/niña3.png" alt="Foto 3"></div>
@@ -232,57 +233,83 @@
           <div class="carrusel-item-2"><img src="img/niña7.png" alt="Foto 7"></div>
           <div class="carrusel-item-2"><img src="img/niña8.png" alt="Foto 8"></div>
           <div class="carrusel-item-2"><img src="img/niña9.png" alt="Foto 9"></div>
-
         </div>
       </div>
     </section>
 
-    <!-- Sección final para el botón de Confirmar Asistencia -->
- 
-<!-- Sección final para confirmar asistencia por WhatsApp -->
+    <!-- Sección final para confirmar asistencia por WhatsApp -->
     <section class="caja-contenido seccion-confirmacion-final">
       <p class="texto-confirmacion-final" style="color: #225685;">
         Confirma tu asistencia para preparar cada detalle.
-   <br>
-       Confirmar antes del 10 DE MAYO DEL 2027.
+        <br>
+        Confirmar antes del 10 DE MAYO DEL 2027.
       </p>
-      <a href="https://wa.me/5611848107?text=HOLA%20CONFIRMO%20MI%20ASISTENCIA%20PARA%20ACOMPA%C3%91ARTE%20A%20BRILLAR%20EN%20TU%20NOCHE%0ANOMBRE%20%3A%0AFAMILIA%3A" 
-      id="btnConfirmarWhatsApp"
-      target="_blank" 
-      rel="noopener noreferrer" 
-      class="btn-encabezado btn-whatsapp-final">
-     <svg class="icono-whatsapp-btn" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
-    <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.453 3.484 1.328 5.016l-1.391 5.078 5.203-1.359c1.469.797 3.125 1.219 4.828 1.219 5.516 0 9.969-4.453 9.969-9.969s-4.453-9.984-9.969-9.984zm5.828 14.141c-.25.703-1.438 1.344-1.984 1.422-.516.078-1.172.109-1.891-.125-.438-.141-1-.328-1.734-.641-3.047-1.313-5.031-4.375-5.188-4.578-.156-.203-1.234-1.641-1.234-3.125s.781-2.219 1.063-2.516c.281-.297.609-.375.813-.375.203 0 .406 0 .578.016.188.016.438-.063.688.516.25.594.859 2.094.938 2.25.078.156.125.344.016.547-.109.203-.156.328-.313.516-.156.188-.328.406-.469.547-.156.156-.328.328-.141.641.188.313.828 1.359 1.766 2.188 1.219 1.078 2.234 1.422 2.547 1.578.313.156.5.125.688-.078.188-.203.781-.906.984-1.219.203-.313.422-.266.703-.156.281.109 1.797.844 2109 1 .313.156.516.234.594.375.078.141.078.813-.172 1.516z"/>
-  </svg>
-  <span>Confirmar Asistencia</span>
-</a>
+      <a href="https://wa.me/5561479615?text=HOLA%20CONFIRMO%20MI%20ASISTENCIA%20PARA%20ACOMPA%C3%91ARTE%20A%20BRILLAR%20EN%20TU%20NOCHE%0ANOMBRE%20%3A%0AFAMILIA%20%3A"
+         id="btnConfirmarWhatsApp"
+         target="_blank"
+         rel="noopener noreferrer"
+         class="btn-encabezado btn-whatsapp-final">
+        <svg class="icono-whatsapp-btn" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+          <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.453 3.484 1.328 5.016l-1.391 5.078 5.203-1.359c1.469.797 3.125 1.219 4.828 1.219 5.516 0 9.969-4.453 9.969-9.969s-4.453-9.984-9.969-9.984zm5.828 14.141c-.25.703-1.438 1.344-1.984 1.422-.516.078-1.172.109-1.891-.125-.438-.141-1-.328-1.734-.641-3.047-1.313-5.031-4.375-5.188-4.578-.156-.203-1.234-1.641-1.234-3.125s.781-2.219 1.063-2.516c.281-.297.609-.375.813-.375.203 0 .406 0 .578.016.188.016.438-.063.688.516.25.594.859 2.094.938 2.25.078.156.125.344.016.547-.109.203-.156.328-.313.516-.156.188-.328.406-.469.547-.156.156-.328.328-.141.641.188.313.828 1.359 1.766 2.188 1.219 1.078 2.234 1.422 2.547 1.578.313.156.5.125.688-.078.188-.203.781-.906.984-1.219.203-.313.422-.266.703-.156.281.109 1.797.844 2.109 1 .313.156.516.234.594.375.078.141.078.813-.172 1.516z"/>
+        </svg>
+        <span>Confirmar Asistencia</span>
+      </a>
     </section>
-  
+
   </main>
 
+  <!-- Ventana superpuesta de Datos Bancarios -->
+  <div id="modalBancos" class="modal-bancos" aria-hidden="true" role="dialog" aria-labelledby="tituloModalBancos">
+    <div class="modal-bancos-contenido">
+      <button type="button" id="btnCerrarBancos" class="modal-bancos-cerrar" aria-label="Cerrar y volver a la invitación">&times;</button>
+
+      <h3 id="tituloModalBancos" class="modal-bancos-titulo">Datos Bancarios</h3>
+      <p class="modal-bancos-subtexto">Tu presencia es mi mayor regalo, pero si deseas hacerme un detalle, puedes realizar una transferencia o depósito a la siguiente cuenta bancaria: </p>
+       
+      <div class="dato-bancario-item">
+        <span class="dato-bancario-etiqueta">BANCO</span>
+        <p id="dato-titular" class="dato-bancario-valor">HSBC</p>
+        <button type="button" class="btn-copiar" onclick="copiarTexto('dato-titular', this)">Copiar</button>
+      </div>
+      <div class="dato-bancario-item">
+        <span class="dato-bancario-etiqueta">Titular</span>
+        <p id="dato-titular" class="dato-bancario-valor">Juan Carlos Pacheco Estrada</p>
+        <button type="button" class="btn-copiar" onclick="copiarTexto('dato-titular', this)">Copiar</button>
+      </div>
+
+      <div class="dato-bancario-item">
+        <span class="dato-bancario-etiqueta"> Cuenta</span>
+        <p id="dato-banco" class="dato-bancario-valor">4213166051177446</p>
+        <button type="button" class="btn-copiar" onclick="copiarTexto('dato-banco', this)">Copiar</button>
+      </div>
+            <div class="dato-bancario-item">
+        <span class="dato-bancario-etiqueta">CONCEPTO</span>
+        <p id="dato-banco" class="dato-bancario-valor">REGALO</p>
+        <button type="button" class="btn-copiar" onclick="copiarTexto('dato-banco', this)">Copiar</button>
+      </div>
+    </div>
+  </div>
+
   <!-- 5. SCRIPTS JAVASCRIPT -->
-   
-<script>
-  // Fecha límite para confirmar asistencia: Año, Mes (0 = Enero), Día, Hora, Minuto, Segundo
-const fechaLimiteConfirmacion = new Date(2027, 4, 10, 23, 59, 59).getTime();
-const btnConfirmarWA = document.getElementById("btnConfirmarWhatsApp");
+  <script>
+    // Fecha límite para confirmar asistencia: Año, Mes (0 = Enero), Día, Hora, Minuto, Segundo
+    const fechaLimiteConfirmacion = new Date(2027, 4, 10, 23, 59, 59).getTime();
+    const btnConfirmarWA = document.getElementById("btnConfirmarWhatsApp");
 
-if (btnConfirmarWA && Date.now() > fechaLimiteConfirmacion) {
-  // 1. Elimina el enlace y bloquea cualquier clic
-  btnConfirmarWA.removeAttribute("href");
-  btnConfirmarWA.classList.add("btn-deshabilitado");
+    if (btnConfirmarWA && Date.now() > fechaLimiteConfirmacion) {
+      btnConfirmarWA.removeAttribute("href");
+      btnConfirmarWA.classList.add("btn-deshabilitado");
 
-  // 2. Cambia el texto del botón (opcional)
-  const textoSpan = btnConfirmarWA.querySelector("span");
-  if (textoSpan) {
-    textoSpan.innerText = "Confirmación Cerrada";
-  }
+      const textoSpan = btnConfirmarWA.querySelector("span");
+      if (textoSpan) {
+        textoSpan.innerText = "Confirmación Cerrada";
+      }
 
-  // 3. Evita navegación por si alguien intenta activarlo
-  btnConfirmarWA.addEventListener("click", function(e) {
-    e.preventDefault();
-  });
-}
+      btnConfirmarWA.addEventListener("click", function(e) {
+        e.preventDefault();
+      });
+    }
+
     document.addEventListener("DOMContentLoaded", function() {
       // 1. Cuenta Regresiva
       const fechaEvento = new Date(2027, 4, 22, 17, 1, 1).getTime();
@@ -370,9 +397,50 @@ if (btnConfirmarWA && Date.now() > fechaLimiteConfirmacion) {
           }, 1200);
         });
       }
+
+      // 4. Overlay de Datos Bancarios (mantiene la música activa)
+      const modalBancos = document.getElementById("modalBancos");
+      const btnAbrirBancos = document.getElementById("btnAbrirBancos");
+      const btnCerrarBancos = document.getElementById("btnCerrarBancos");
+
+      function abrirModalBancos() {
+        if (!modalBancos) return;
+        modalBancos.classList.add("activo");
+        modalBancos.setAttribute("aria-hidden", "false");
+        document.body.style.overflow = "hidden";
+      }
+
+      function cerrarModalBancos() {
+        if (!modalBancos) return;
+        modalBancos.classList.remove("activo");
+        modalBancos.setAttribute("aria-hidden", "true");
+        document.body.style.overflow = "auto";
+      }
+
+      if (btnAbrirBancos) {
+        btnAbrirBancos.addEventListener("click", abrirModalBancos);
+      }
+
+      if (btnCerrarBancos) {
+        btnCerrarBancos.addEventListener("click", cerrarModalBancos);
+      }
+
+      if (modalBancos) {
+        modalBancos.addEventListener("click", (e) => {
+          if (e.target === modalBancos) {
+            cerrarModalBancos();
+          }
+        });
+      }
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && modalBancos && modalBancos.classList.contains("activo")) {
+          cerrarModalBancos();
+        }
+      });
     });
 
-    // 4. Forzar que la página siempre suba al recargar
+    // 5. Forzar que la página siempre suba al recargar
     if ('scrollRestoration' in history) {
       history.scrollRestoration = 'manual';
     }
@@ -380,6 +448,23 @@ if (btnConfirmarWA && Date.now() > fechaLimiteConfirmacion) {
     window.addEventListener('beforeunload', () => {
       window.scrollTo(0, 0);
     });
+
+    // 6. Copiar datos bancarios al portapapeles
+    function copiarTexto(idElemento, boton) {
+      const elemento = document.getElementById(idElemento);
+      if (!elemento) return;
+      const texto = elemento.innerText.trim();
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(texto).then(() => {
+          const textoOriginal = boton.innerText;
+          boton.innerText = "Copiado";
+          setTimeout(() => {
+            boton.innerText = textoOriginal;
+          }, 1500);
+        }).catch(() => {});
+      }
+    }
   </script>
 </body>
 </html>
